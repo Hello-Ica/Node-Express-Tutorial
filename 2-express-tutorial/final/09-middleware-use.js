@@ -14,9 +14,9 @@ app.get('/about', (req,res) => {
 app.get('/api/products', (req, res) =>{
   res.send('Prodcuts')
 })
-app.get('/api/items', (req, res => {
+app.get('/api/items', (req, res )   => {
   res.send('Items')
-}))
+})
 
 app.listen(5000, () => {
   console.log('listening to port 5000....')
