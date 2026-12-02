@@ -11,6 +11,7 @@ app.get('/', (req, res) =>{
 app.get('/about', (req,res) => {
   res.send('About')
 })
+//conect to the correct file path of the api
 app.get('/api/products', (req, res) =>{
   res.send('Prodcuts')
 })
